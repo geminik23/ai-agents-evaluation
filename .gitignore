@@ -1,0 +1,12 @@
+/target/
+
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+
+# Local study outputs, not versioned scenarios or Cargo.lock
+/runs/
+/reports/
+/observability_data/
+*.log
